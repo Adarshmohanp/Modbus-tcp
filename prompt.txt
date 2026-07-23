@@ -1,0 +1,22 @@
+Implement a Modbus TCP multi-server (multiple independent server instances) in Python.
+
+Requirements:
+- Use the `pymodbus` library (async API, latest 3.x).
+- Spin up N independent Modbus TCP servers, each on its own port (e.g., 5020, 5021, 5022...), configurable via a list or config dict.
+- Each server has its own data store (holding registers, input registers, coils, discrete inputs) so they don't share state.
+- Run all servers concurrently using asyncio (asyncio.gather / TaskGroup).
+- Initialize each server's registers with distinct default values so I can tell them apart.
+- Add a background task that periodically updates some holding/input registers (simulate live data) per server.
+- Include clean startup and graceful shutdown (handle SIGINT/SIGTERM, cancel tasks, close servers).
+- Add structured logging showing which server/port handled what.
+- Make host, ports, unit/slave IDs, and register sizes configurable at the top of the file or via argparse.
+- Provide a short test script or instructions using a Modbus client to read/write registers on two different servers and confirm isolation.
+
+Deliverables:
+1. `multi_server.py` — the multi-server implementation.
+2. `client_test.py` — a client that connects to two servers and reads/writes to verify independence.
+3. A brief README section explaining how to run it and expected output.
+
+Keep the code clean, typed, and commented. Explain any pymodbus version-specific API choices.
+
+create this inside the multiServer
