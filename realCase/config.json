@@ -1,0 +1,37 @@
+{
+  "poll_interval_seconds": 3,
+  "register_start": 0,
+  "register_count": 5,
+  "gateways": [
+    {
+      "ip": "127.0.0.1",
+      "port": 502,
+      "slaves": [
+        { "slave_id": 1, "name": "Server 1" },
+        { "slave_id": 2, "name": "Server 2" },
+        { "slave_id": 3, "name": "Server .." },
+        { "slave_id": 4, "name": "Server 4" }
+      ]
+    },
+    {
+      "ip": "127.0.0.2",
+      "port": 502,
+      "slaves": [
+        { "slave_id": 1, "name": "Server 1" },
+        { "slave_id": 2, "name": "Server 2" },
+        { "slave_id": 3, "name": "Server .." },
+        { "slave_id": 4, "name": "Server 4" }
+      ]
+    },
+    {
+      "ip": "127.0.0.3",
+      "port": 502,
+      "slaves": [
+        { "slave_id": 1, "name": "Server 1" },
+        { "slave_id": 2, "name": "Server 2" },
+        { "slave_id": 3, "name": "Server .." },
+        { "slave_id": 4, "name": "Server 4" }
+      ]
+    }
+  ]
+}
